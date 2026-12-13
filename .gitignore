@@ -19,3 +19,15 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+# Local logs and paper-trading output
+paper_trades.csv
+arb_bot.log
+monitor_log.csv
+
+# Python
+__pycache__/
+*.pyc
+
+# Secrets
+.env

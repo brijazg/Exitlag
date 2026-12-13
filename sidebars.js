@@ -304,6 +304,11 @@ module.exports = {
                     label: "SPACE ID Name Service and SPACE ID",
                     id: "manta-pacific/Space ID",
                 },
+                {
+                    type: "category",
+                    label: "Developer Examples",
+                    items: ["developers/PaperArbitrageScanner"],
+                },
             ],
         },
     ],
